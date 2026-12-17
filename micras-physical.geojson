@@ -1,0 +1,1712 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Benacia",
+        "category": "continent",
+        "tier": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -132.5,
+          46.14
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Apollonia",
+        "category": "continent",
+        "tier": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -21.7,
+          24.3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Keltia",
+        "category": "continent",
+        "tier": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99,
+          40.25
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Eura",
+        "category": "continent",
+        "tier": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.5,
+          -26.02
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Cibola",
+        "category": "continent",
+        "tier": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -150,
+          -43.69
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tapfer",
+        "category": "continent",
+        "tier": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83,
+          -47.62
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Corum",
+        "category": "continent",
+        "tier": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105,
+          -49.58
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Eastern Ocean",
+        "category": "water",
+        "tier": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146,
+          -37.26
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Great Western Sea",
+        "category": "water",
+        "tier": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -175.09,
+          65.79
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Cosimo Sea",
+        "category": "water",
+        "tier": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -147.52,
+          30.44
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shire Sea",
+        "category": "water",
+        "tier": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.41,
+          17.47
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Central Sea",
+        "category": "water",
+        "tier": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.82,
+          -1.44
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Northern Sea",
+        "category": "water",
+        "tier": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [154.4134, 19.2111]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Orange Sea",
+        "category": "water",
+        "tier": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.64,
+          -2.19
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Captive Sea",
+        "category": "water",
+        "tier": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.94,
+          15.03
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sea of Storms",
+        "category": "water",
+        "tier": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          90.75,
+          -14.34
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "North Raynor Sea",
+        "category": "water",
+        "tier": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.22,
+          -17.14
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "South Raynor Sea",
+        "category": "water",
+        "tier": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.25,
+          -41.35
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Halberd Strait",
+        "category": "water",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.14,
+          55.58
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bruges Bay",
+        "category": "water",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.85,
+          51.62
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hyperion Bay",
+        "category": "water",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.77,
+          35.22
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "R. Elwynn",
+        "category": "water",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-112.6049, 42.9418]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gulf of Khaz",
+        "category": "water",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.78,
+          20.15
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Crescent Lake",
+        "category": "water",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-81.9945, -7.9724]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Source River",
+        "category": "water",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-79.4765, -10.8165]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lake Tibernia",
+        "category": "water",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-77.5019, -13.6429]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Freezing River",
+        "category": "water",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-78.8197, -15.7757]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "R. Camoleo",
+        "category": "water",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-37.6075, 42.9107]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lake Lamantia",
+        "category": "water",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.12,
+          37.27
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lake Christoph",
+        "category": "water",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.35,
+          23.86
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "R. Antya",
+        "category": "water",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -42.717,
+          22.5369
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lake Odlum",
+        "category": "water",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-34.9173, 17.2769]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Carama Bay",
+        "category": "water",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -31.09,
+          4.32
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Herrin Bay",
+        "category": "water",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.36,
+          13.88
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dyre Straits",
+        "category": "water",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.13,
+          3.46
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Strait of Pearls",
+        "category": "water",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.01,
+          40.95
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pond Strait",
+        "category": "water",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.42,
+          31.69
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "O'Rear Strait",
+        "category": "water",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.14,
+          32.83
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Red Lake",
+        "category": "water",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.53,
+          46.18
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lake Tulsa",
+        "category": "water",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.79,
+          49.75
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lake Caledonia",
+        "category": "water",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          96.33,
+          56.61
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lake Redinia",
+        "category": "water",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.32,
+          38.24
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lake Morovia",
+        "category": "water",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.34,
+          43.29
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Strait of Haifa",
+        "category": "water",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.14,
+          35.21
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Taylor Bay",
+        "category": "water",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          147.11,
+          49.81
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lake Cherusken",
+        "category": "water",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.57,
+          12.85
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lake Leys",
+        "category": "water",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.36,
+          -38.13
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lake Erik",
+        "category": "water",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.87,
+          -40.36
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Austral Strait",
+        "category": "water",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.78,
+          -50.01
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lake Norton",
+        "category": "water",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          96.56,
+          -47.65
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gaeos Strait",
+        "category": "water",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.4,
+          -8.55
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Borders Bay",
+        "category": "water",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -62.09,
+          -47.56
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "R. Egale",
+        "category": "water",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-81.5596, -54.9228]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Newport Strait",
+        "category": "water",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.17,
+          -54.75
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Leng",
+        "category": "island",
+        "tier": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-107.221, 84.5436]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Isle of Bifrost",
+        "category": "island",
+        "tier": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.5839,
+          76.0998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Fifth Isle",
+        "category": "island",
+        "tier": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-79.7478, 61.7893]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Benacian Archipelago",
+        "category": "island",
+        "tier": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-159.3735, 35.8144]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Florencia",
+        "category": "island",
+        "tier": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -145.85,
+          22.86
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Khaz Modan Isles",
+        "category": "island",
+        "tier": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-129.2276, 16.4046]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Istvanistan Island",
+        "category": "island",
+        "tier": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-76.2927, -9.8656]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Skerry Isles",
+        "category": "island",
+        "tier": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.5191,
+          5.7211
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "North Island",
+        "category": "island",
+        "tier": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          161.5,
+          18.65
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "South Island",
+        "category": "island",
+        "tier": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [161.1116, -2.1316]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "El Dorado",
+        "category": "island",
+        "tier": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -154,
+          -25.03
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sypyr",
+        "category": "island",
+        "tier": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-170.1045, -79.9897]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Caplona",
+        "category": "island",
+        "tier": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-27.4468, -84.0516]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Corcyra",
+        "category": "island",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-171.486, 73.9737]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hallenium",
+        "category": "island",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-165.8815, 73.3661]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lesser Automatica",
+        "category": "island",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-139.1656, 67.8977]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Isle of Volsung",
+        "category": "island",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.4518,
+          73.8486
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mirioth",
+        "category": "island",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-109.6632, 9.1836]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Amity",
+        "category": "island",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-100.4231, 5.6928]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Yardistan",
+        "category": "island",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-95.3627, -1.7773]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Floyd Island",
+        "category": "island",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -44.5,
+          60.87
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Glanurchy Island",
+        "category": "island",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -20.8308,
+          63.6571
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kendall Isle",
+        "category": "island",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22,
+          21.11
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pond Isle",
+        "category": "island",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.9767,
+          27.6695
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Islas de la Libertad",
+        "category": "island",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.1909,
+          5.9009
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lindley Isle",
+        "category": "island",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [141.1778, 70.0605]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Madison Isle",
+        "category": "island",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [174.1868, 67.2485]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Terra Ceta",
+        "category": "island",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          142.5,
+          26.51
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Corpian Archipelago",
+        "category": "island",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.2912,
+          14.1435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Liberty I.",
+        "category": "island",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [148.7717, 1.0692]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Equality I.",
+        "category": "island",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [150.1078, -0.1973]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fraternity I.",
+        "category": "island",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [152.3362, -0.0837]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Anterra",
+        "category": "island",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [152.0403, -15.2446]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Freeburg Isle",
+        "category": "island",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [87.9861, -63.6042]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Airosamente",
+        "category": "island",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.79,
+          -24.18
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Setauket",
+        "category": "island",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-110.6523, -24.0095]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Solaria",
+        "category": "island",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-126.0072, -29.2184]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Nelaga",
+        "category": "island",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.69,
+          -33.34
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Armoria",
+        "category": "island",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-105.1643, -29.5736]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Maraguo",
+        "category": "island",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-108.1898, -40.5569]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mar Sara",
+        "category": "island",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.85,
+          -68.89
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Micronia",
+        "category": "island",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-65.7365, -33.0642]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ferien",
+        "category": "island",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-68.9388, -34.0575]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Crystal Island",
+        "category": "island",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-42.4797, -34.2317]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mt. Octavian",
+        "category": "mountain",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-147.0149, 48.6357]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mt. Brio",
+        "category": "mountain",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -131.18,
+          57.27
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mt. Balor",
+        "category": "mountain",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.17,
+          46.38
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mt. Medivh",
+        "category": "mountain",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-132.7433, 44.1636]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mt. Crestfall",
+        "category": "mountain",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-114.026, 36.749]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mt. Horn",
+        "category": "mountain",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-80.9875, 64.1575]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mt. Brenljak",
+        "category": "mountain",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.47,
+          -11.72
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mt. Fenrir",
+        "category": "mountain",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-55.3839, 47.8173]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mt. Yaanek",
+        "category": "mountain",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-94.7107, 76.7661]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mt. Ni",
+        "category": "mountain",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-31.3031, 33.0434]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mt. Stone",
+        "category": "mountain",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-29.5244, 31.9403]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mt. Kosygen",
+        "category": "mountain",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-23.9167, 28.0447]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mt. Audentior",
+        "category": "mountain",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -40.68,
+          29.17
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mt. Demesos",
+        "category": "mountain",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -31.8,
+          25.47
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mt. Atlantis",
+        "category": "mountain",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -24.68,
+          22.17
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mt. Fabon",
+        "category": "mountain",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -52.28,
+          16.38
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mt. Temoe",
+        "category": "mountain",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.57,
+          14.97
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mt. Guardian",
+        "category": "mountain",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [102.303, 54.0634]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mt. Lacara",
+        "category": "mountain",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [102.3408, 28.4303]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mt. Duranian",
+        "category": "mountain",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [47.2285, -30.3567]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mt. Isa",
+        "category": "mountain",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [105.8047, -51.6831]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mt. Urojea",
+        "category": "mountain",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.28,
+          -30.13
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mt. Talon",
+        "category": "mountain",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.17,
+          -46.72
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mt. Dracon",
+        "category": "mountain",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.88,
+          -50.63
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mt. Bagel",
+        "category": "mountain",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.07,
+          -55.03
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mt. Yulia",
+        "category": "mountain",
+        "tier": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-160.3157, -84.1269]
+      }
+    }
+  ]
+}

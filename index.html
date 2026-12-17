@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <title>Micras</title>
+    <meta name="viewport" content="initial-scale=1,maximum-scale=1,user-scalable=no" />
+    <link href="https://api.mapbox.com/mapbox-gl-js/v3.9.0/mapbox-gl.css" rel="stylesheet" />
+    <script src="https://api.mapbox.com/mapbox-gl-js/v3.9.0/mapbox-gl.js"></script>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #05070d;
+            font-family: system-ui, sans-serif;
+        }
+
+        #map {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            width: 100%;
+        }
+
+        #coords-hud {
+            position: absolute;
+            bottom: 16px;
+            left: 16px;
+            z-index: 10;
+            background: rgba(10, 14, 24, 0.85);
+            color: #e2e8f0;
+            padding: 8px 12px;
+            border-radius: 6px;
+            font-size: 13px;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+    </style>
+</head>
+
+<body>
+    <div id="map"></div>
+    <div id="coords-hud">Hacé clic en cualquier punto del mapa para copiar sus coordenadas</div>
+
+    <script>
+        mapboxgl.accessToken = 'pk.eyJ1IjoicmFtYXlhYmVuIiwiYSI6ImNsbGRzaTBxbzBjZmMzaW14eHl6czVuYTIifQ.Nr--6MaU4l6007iCyV_AoA';
+
+        // Convierte un PNG equirectangular (90°N a 90°S) a Web Mercator (85.0511°N a 85.0511°S)
+        async function equirectangularToMercatorDataURL(source) {
+            let img = await source;
+
+            if (typeof img === 'string') {
+                const url = img;
+                img = new Image();
+                img.crossOrigin = 'anonymous';
+                img.src = url;
+            }
+
+            if (!img.complete || img.naturalWidth === 0) {
+                await new Promise((resolve, reject) => {
+                    img.onload = resolve;
+                    img.onerror = reject;
+                });
+            }
+
+            const MAX_LAT = 85.0511287798066;
+            const IMG_MAX_LAT = 90;
+            const toRad = (deg) => (deg * Math.PI) / 180;
+            const maxMercY = Math.log(Math.tan(Math.PI / 4 + toRad(MAX_LAT) / 2));
+
+            const width = img.width;
+            const mercHeight = Math.round((width * maxMercY) / Math.PI);
+
+            const srcCanvas = document.createElement('canvas');
+            srcCanvas.width = width;
+            srcCanvas.height = img.height;
+            const srcCtx = srcCanvas.getContext('2d');
+            srcCtx.drawImage(img, 0, 0);
+            const srcData = srcCtx.getImageData(0, 0, width, img.height);
+
+            const oceanR = srcData.data[0];
+            const oceanG = srcData.data[1];
+            const oceanB = srcData.data[2];
+            const oceanA = srcData.data[3];
+
+            const dstCanvas = document.createElement('canvas');
+            dstCanvas.width = width;
+            dstCanvas.height = mercHeight;
+            const dstCtx = dstCanvas.getContext('2d');
+            const dstData = dstCtx.createImageData(width, mercHeight);
+
+            for (let y = 0; y < mercHeight; y++) {
+                const mercY = maxMercY - (y / mercHeight) * (2 * maxMercY);
+                const lat = (2 * Math.atan(Math.exp(mercY)) - Math.PI / 2) * (180 / Math.PI);
+
+                if (lat > IMG_MAX_LAT || lat < -IMG_MAX_LAT) {
+                    for (let x = 0; x < width; x++) {
+                        const dstIdx = (y * width + x) * 4;
+                        dstData.data[dstIdx] = oceanR;
+                        dstData.data[dstIdx + 1] = oceanG;
+                        dstData.data[dstIdx + 2] = oceanB;
+                        dstData.data[dstIdx + 3] = oceanA;
+                    }
+                    continue;
+                }
+
+                const srcY = Math.min(
+                    img.height - 1,
+                    Math.max(0, Math.round(((IMG_MAX_LAT - lat) / (2 * IMG_MAX_LAT)) * img.height))
+                );
+
+                const srcRowOffset = srcY * width * 4;
+                const dstRowOffset = y * width * 4;
+                dstData.data.set(
+                    srcData.data.subarray(srcRowOffset, srcRowOffset + width * 4),
+                    dstRowOffset
+                );
+            }
+
+            dstCtx.putImageData(dstData, 0, 0);
+            return dstCanvas.toDataURL('image/png');
+        }
+
+        const map = new mapboxgl.Map({
+            container: 'map',
+            style: 'mapbox://styles/ramayaben/cbnff99hkyhewgqh2va0g2vp4',
+            projection: 'globe',
+            center: [-30, 30],
+            zoom: 2.0
+        });
+
+        map.on('style.load', async () => {
+            map.setFog({
+                color: 'rgb(186, 210, 235)',
+                'high-color': 'rgb(36, 92, 223)',
+                'horizon-blend': 0.02,
+                'space-color': 'rgb(8, 10, 20)',
+                'star-intensity': 0.65
+            });
+
+            // 1. Capa base reproyectada a Web Mercator para encajar 1:1 en el globo
+            const mercatorMapUrl = await equirectangularToMercatorDataURL('micras.png');
+
+            map.addSource('micras', {
+                type: 'image',
+                url: mercatorMapUrl,
+                coordinates: [
+                    [-180, 85.0511],
+                    [180, 85.0511],
+                    [180, -85.0511],
+                    [-180, -85.0511]
+                ]
+            });
+
+            map.addLayer({
+                id: 'micras-base-layer',
+                type: 'raster',
+                source: 'micras',
+                paint: { 'raster-fade-duration': 0 }
+            });
+
+            // 2. Fuente GeoJSON con coordenadas recalibradas
+            map.addSource('micras-physical', {
+                type: 'geojson',
+                data: './micras-physical.geojson'
+            });
+
+            // 3. Capa terrestre: Continentes, Islas y Montañas
+            map.addLayer({
+                id: 'micras-land-labels',
+                type: 'symbol',
+                source: 'micras-physical',
+                filter: ['!=', ['get', 'category'], 'water'],
+                layout: {
+                    'text-field': [
+                        'case',
+                        ['==', ['get', 'category'], 'mountain'], ['concat', '▲ ', ['get', 'name']],
+                        ['get', 'name']
+                    ],
+                    'text-font': ['Open Sans Bold', 'Arial Unicode MS Bold'],
+                    'text-transform': [
+                        'case',
+                        ['==', ['get', 'category'], 'continent'], 'uppercase',
+                        'none'
+                    ],
+                    'text-letter-spacing': [
+                        'case',
+                        ['==', ['get', 'category'], 'continent'], 0.25,
+                        0.03
+                    ],
+                    'text-size': [
+                        'interpolate', ['linear'], ['zoom'],
+                        1.2, ['case', ['==', ['get', 'tier'], 1], 12, 0],
+                        1.8, ['case', ['==', ['get', 'tier'], 1], 14, ['==', ['get', 'tier'], 2], 10, 0],
+                        2.5, ['case', ['==', ['get', 'tier'], 1], 16, ['==', ['get', 'tier'], 2], 12, 9.5],
+                        4.0, ['case', ['==', ['get', 'tier'], 1], 19, ['==', ['get', 'tier'], 2], 14, 11.5]
+                    ],
+                    'symbol-sort-key': ['get', 'tier'],
+                    'text-max-width': 9
+                },
+                paint: {
+                    'text-color': [
+                        'match', ['get', 'category'],
+                        'continent', '#ffffff',
+                        'mountain', '#fde68a',
+                        'island', '#f1f5f9',
+                        '#ffffff'
+                    ],
+                    'text-halo-color': 'rgba(10, 18, 12, 0.88)',
+                    'text-halo-width': [
+                        'case',
+                        ['==', ['get', 'tier'], 1], 2.0,
+                        1.4
+                    ],
+                    'text-opacity': [
+                        'interpolate', ['linear'], ['zoom'],
+                        3.8, 0.95,
+                        5.5, ['case', ['==', ['get', 'category'], 'continent'], 0.35, 0.95]
+                    ]
+                }
+            });
+
+            // 4. Capa hidrográfica: Océanos, Mares, Lagos, Ríos y Estrechos
+            map.addLayer({
+                id: 'micras-water-labels',
+                type: 'symbol',
+                source: 'micras-physical',
+                filter: ['==', ['get', 'category'], 'water'],
+                layout: {
+                    'text-field': ['get', 'name'],
+                    'text-font': ['Open Sans Regular', 'Arial Unicode MS Regular'],
+                    'text-letter-spacing': [
+                        'case',
+                        ['==', ['get', 'tier'], 1], 0.2,
+                        0.05
+                    ],
+                    'text-size': [
+                        'interpolate', ['linear'], ['zoom'],
+                        1.2, ['case', ['==', ['get', 'tier'], 1], 11.5, 0],
+                        1.8, ['case', ['==', ['get', 'tier'], 1], 13, ['==', ['get', 'tier'], 2], 10.5, 0],
+                        2.5, ['case', ['==', ['get', 'tier'], 1], 15, ['==', ['get', 'tier'], 2], 12, 9.5],
+                        4.0, ['case', ['==', ['get', 'tier'], 1], 17, ['==', ['get', 'tier'], 2], 13.5, 11]
+                    ],
+                    'symbol-sort-key': ['get', 'tier'],
+                    'text-max-width': 8
+                },
+                paint: {
+                    'text-color': '#bae6fd',
+                    'text-halo-color': 'rgba(5, 25, 55, 0.88)',
+                    'text-halo-width': 1.5
+                }
+            });
+        });
+
+        // Helper: clic en el mapa para ajustar cualquier coordenada puntual
+        map.on('click', (e) => {
+            const lon = Number(e.lngLat.lng.toFixed(4));
+            const lat = Number(e.lngLat.lat.toFixed(4));
+            const snippet = `[${lon}, ${lat}]`;
+            navigator.clipboard?.writeText(snippet);
+            document.getElementById('coords-hud').textContent = `Copiado: ${snippet}`;
+        });
+    </script>
+</body>
+
+</html>
